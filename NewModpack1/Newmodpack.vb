@@ -38,6 +38,7 @@ Overworld Biomes
     https://www.curseforge.com/minecraft/mc-mods/sleepy-hollows
     https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys
     https://www.curseforge.com/minecraft/mc-mods/ferdinands-flowers
+    https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes
 Nether Biomes
     https://www.curseforge.com/minecraft/mc-mods/betternether-forge
     https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion
@@ -45,6 +46,7 @@ Nether Biomes
     https://www.curseforge.com/minecraft/mc-mods/cinderscapes
     https://www.curseforge.com/minecraft/mc-mods/nether-biomes-compat
     https://modrinth.com/mod/biolith/versions?g=1.20.1&l=forge
+    https://www.curseforge.com/minecraft/mc-mods/nether-descent
 
 End Biomes
     https://www.curseforge.com/minecraft/mc-mods/betterend-forge
@@ -277,6 +279,8 @@ Decoration
     https://www.curseforge.com/minecraft/mc-mods/macaws-windows
     https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls
     https://www.curseforge.com/minecraft/mc-mods/macaws-bridges
+    https://www.curseforge.com/minecraft/mc-mods/chimes
+    https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture
 
 Coremods
     https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness
@@ -285,6 +289,8 @@ Coremods
     https://www.curseforge.com/minecraft/mc-mods/mining-master
     https://www.curseforge.com/minecraft/mc-mods/cold-sweat
     https://www.curseforge.com/minecraft/mc-mods/spice-of-life-onion
+    https://www.curseforge.com/minecraft/mc-mods/gravestone-mod
+    https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity
 
 Fishing
     https://modrinth.com/mod/tide
@@ -315,8 +321,74 @@ Fun
     https://www.curseforge.com/minecraft/mc-mods/explorers-compass
     https://www.curseforge.com/minecraft/mc-mods/natures-compass
     https://modrinth.com/mod/automobility
+    https://www.curseforge.com/minecraft/mc-mods/demis-enigmatic-dice
 
+Storage (done)
+    https://www.curseforge.com/minecraft/mc-mods/storage-racks
+    https://www.curseforge.com/minecraft/mc-mods/toms-storage
+    https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
+    https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
 
+Structures 
+    https://modrinth.com/mod/hobbit-hill-village
+    https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions
+    https://legacy.curseforge.com/minecraft/mc-mods/create-structures-arise
+    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise
+    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas
+    https://www.curseforge.com/minecraft/mc-mods/idas
+    https://www.curseforge.com/minecraft/mc-mods/integrated-dungeons-arise
+    https://www.curseforge.com/minecraft/mc-mods/mo-structures
+    https://modrinth.com/mod/sky-whale-ship
+    https://legacy.curseforge.com/minecraft/mc-mods/sky-arena
+    https://legacy.curseforge.com/minecraft/mc-mods/ati-structures
+    https://modrinth.com/mod/spiral-tower-villages
+    https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl
+    https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns
+    https://modrinth.com/datapack/explorify
+    https://modrinth.com/datapack/cherry-monastery
+    https://legacy.curseforge.com/minecraft/mc-mods/explore-ruins-aether
+    https://www.curseforge.com/minecraft/mc-mods/integrated-cataclysm
+    https://www.curseforge.com/minecraft/mc-mods/structory
+    https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined
+    https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures
+    https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures
+    https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures
+    https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures
+    https://www.curseforge.com/minecraft/mc-mods/yungs-bridges
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-end-island
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons
+    https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge
+    https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures
+
+Modpack Utils
+    Kubejs
+    Item Obliterator
+    Block Swap
+    CraftTweaker
+    Connector Sinytra
+    In Control!
+    Crash Asistant
+    https://www.curseforge.com/minecraft/mc-mods/structurify
+    https://www.curseforge.com/minecraft/mc-mods/spark
+
+Performance
+    https://www.curseforge.com/minecraft/mc-mods/ferritecore
+    https://www.curseforge.com/minecraft/mc-mods/radium-reforged
+    https://www.curseforge.com/minecraft/mc-mods/modernfix
+    https://www.curseforge.com/minecraft/mc-mods/entityculling
+    https://www.curseforge.com/minecraft/mc-mods/lazyyyyy
+    https://www.curseforge.com/minecraft/mc-mods/alltheleaks
+    https://www.curseforge.com/minecraft/mc-mods/immersive-optimization
+    https://www.curseforge.com/minecraft/mc-mods/c2me-au-naturel-edition
+    https://www.curseforge.com/minecraft/mc-mods/emeddium-au-naturel-edit
+    https://modrinth.com/mod/tmrv
+    https://modrinth.com/mod/accelerated-rendering-turned
+    https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer
 
     Cooking/Farming
     Farming
@@ -327,46 +399,21 @@ Fun
 
 
 
-Structures 
-    https://modrinth.com/mod/hobbit-hill-village
-    https://legacy.curseforge.com/minecraft/mc-mods/giant-natural-additions
-    https://modrinth.com/mod/abridged
-    https://legacy.curseforge.com/minecraft/mc-mods/create-structures-arise
-    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise
-    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas
-    https://www.curseforge.com/minecraft/mc-mods/idas
-    https://modrinth.com/mod/sky-whale-ship
-    https://modrinth.com/mod/civilizations
-    https://legacy.curseforge.com/minecraft/mc-mods/sky-arena
-    https://legacy.curseforge.com/minecraft/mc-mods/ati-structures
-    https://modrinth.com/mod/spiral-tower-villages
-    https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl
-    https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns
-    https://modrinth.com/datapack/explorify
-    https://modrinth.com/datapack/cherry-monastery
-    https://legacy.curseforge.com/minecraft/mc-mods/explore-ruins-aether
+
+
+
+
+
     https://www.curseforge.com/minecraft/mc-mods/lrs-dynamic-dungeon
-    https://www.curseforge.com/minecraft/mc-mods/integrated-cataclysm
-Storage (done)
-    https://www.curseforge.com/minecraft/mc-mods/storage-racks
-    https://www.curseforge.com/minecraft/mc-mods/toms-storage
-    https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
-    https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
 
 
-Modpack Utils
-    Kubejs
-    Item Obliterator
-    Block Swap
-    CraftTweaker
-    Connector Sinytra
-    In Control!
-    Crash Asistant
+
+
+
 Client
     Advancement Plaques
     Camera Overhaul
-    Emi (Tmrv)
-    Embeddium
+    Emi
     Jade
     Eating Animation
     Dynamic Crosshair
