@@ -39,7 +39,7 @@ Overworld Biomes
     https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys
     https://www.curseforge.com/minecraft/mc-mods/ferdinands-flowers
     https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes
-    https://www.curseforge.com/minecraft/mc-mods/dynamic-waters river go brrrr
+    https://www.curseforge.com/minecraft/mc-mods/dynamic-waters river go brrr
 Nether Biomes
     https://www.curseforge.com/minecraft/mc-mods/betternether-forge
     https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion
