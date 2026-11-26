@@ -22,7 +22,7 @@ Overworld Biomes
     https://www.curseforge.com/minecraft/mc-mods/quark
     https://modrinth.com/mod/biome-dither
     https://www.curseforge.com/minecraft/mc-mods/windsweptmod
-    https://www.curseforge.com/minecraft/mc-mods/dynamictrees
+    https://www.curseforge.com/minecraft/mc-mods/treechop
     https://www.curseforge.com/minecraft/mc-mods/autumnity
     Let's Do Mods
         https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery
@@ -45,7 +45,6 @@ Nether Biomes
     https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion
     https://www.curseforge.com/minecraft/mc-mods/incendium
     https://www.curseforge.com/minecraft/mc-mods/cinderscapes
-    https://www.curseforge.com/minecraft/mc-mods/nether-biomes-compat
     https://modrinth.com/mod/biolith/versions?g=1.20.1&l=forge
     https://www.curseforge.com/minecraft/mc-mods/nether-descent
 
@@ -53,6 +52,7 @@ End Biomes
     https://www.curseforge.com/minecraft/mc-mods/betterend-forge
     https://www.curseforge.com/minecraft/mc-mods/mofus-broken-constellation
     https://www.curseforge.com/minecraft/mc-mods/the-outer-end
+    https://www.curseforge.com/minecraft/mc-mods/endergetic
 
 Other Dimensions
     https://www.curseforge.com/minecraft/mc-mods/aether
@@ -73,7 +73,36 @@ Other Dimensions
     https://modrinth.com/datapack/beyond-the-clouds
     https://www.curseforge.com/minecraft/mc-mods/sky-lands
     https://www.curseforge.com/minecraft/mc-mods/the-ceilands
-
+    https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss
+Dimension Stack:
+    aether
+    Beyond the clouds
+    Overworld
+    delvers beginning (custom dimensions)
+    2nd layer (custom)
+    undergarden
+    giants chalice custom
+    ocean dimension hot versions
+    transitional nether
+    nether
+    dinosaur dimension
+    frost world
+    frost ocean
+    transitional deep dark 
+    vertical ice dimension
+    the midnight
+    tatos
+    otherside
+    macabre
+    desert dimension ancient city 
+    underground abyss
+    deep void x deeper void
+    floating weirdness dimension
+    upside down gravity dimension
+    liminal spaces maybe?
+    end ceilands
+    end
+    voidscape
 Combat
     Battle Styles
         Melee: (Done)
