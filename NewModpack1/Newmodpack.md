@@ -1,14 +1,53 @@
 # Forge 47.4.0
 ## Terrain Generation (Done)
-    https://www.curseforge.com/minecraft/mc-mods/terralith
-    https://www.curseforge.com/minecraft/mc-mods/tectonic-au-naturel-edit
+- [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith)
+- [Tectonic: Au Naturel Edit](https://www.curseforge.com/minecraft/mc-mods/tectonic-au-naturel-edit)
 ## Modpack theoreticals?
     loot gets better the deeper layers you go?
     sanity mod reconfig curse of abyss
     bunch dimensions into layers
+## Dimension Stack:
+    aether
+    Beyond the clouds
+    Overworld
+    delvers beginning (custom dimensions)
+    2nd layer (custom)
+    undergarden
+    giants chalice custom
+    ocean dimension hot versions
+    transitional nether
+    nether
+    dinosaur dimension
+    frost world
+    frost ocean
+    transitional deep dark 
+    vertical ice dimension
+    the midnight
+    tatos
+    otherside
+    macabre
+    desert dimension ancient city 
+    underground abyss
+    deep void x deeper void
+    floating weirdness dimension
+    upside down gravity dimension
+    needs more content
+    liminal spaces maybe?
+    end ceilands
+    end
+    voidscape
 ## Dev
-    Paxi
-    Feature Recycler 
+- [Paxi](https://modrinth.com/mod/paxi)
+- [Feature Recycler](https://www.curseforge.com/minecraft/mc-mods/feature-recycler)
+- [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)
+- [Item Obliterator](https://www.curseforge.com/minecraft/mc-mods/item-obliterator)
+- [Block Swap](https://www.curseforge.com/minecraft/mc-mods/block-swap)
+- [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
+- [Sinytra Connector](https://www.curseforge.com/minecraft/mc-mods/connector)
+- [In Control!](https://www.curseforge.com/minecraft/mc-mods/incontrol)
+- [Crash Assistant](https://www.curseforge.com/minecraft/mc-mods/crash-assistant)
+- [Structurify](https://www.curseforge.com/minecraft/mc-mods/structurify)
+- [Spark](https://www.curseforge.com/minecraft/mc-mods/spark)
 ## Overworld Biomes
 - [Oh The Biomes We've Gone](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone)
 - [Nature's Spirit](https://www.curseforge.com/minecraft/mc-mods/natures-spirit)
@@ -75,36 +114,7 @@
 - [Sky Lands](https://www.curseforge.com/minecraft/mc-mods/sky-lands)
 - [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
 - [Lovecraft: Beyond the Abyss](https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss)
-## Dimension Stack:
-    aether
-    Beyond the clouds
-    Overworld
-    delvers beginning (custom dimensions)
-    2nd layer (custom)
-    undergarden
-    giants chalice custom
-    ocean dimension hot versions
-    transitional nether
-    nether
-    dinosaur dimension
-    frost world
-    frost ocean
-    transitional deep dark 
-    vertical ice dimension
-    the midnight
-    tatos
-    otherside
-    macabre
-    desert dimension ancient city 
-    underground abyss
-    deep void x deeper void
-    floating weirdness dimension
-    upside down gravity dimension
-    needs more content
-    liminal spaces maybe?
-    end ceilands
-    end
-    voidscape
+
 ## Combat
 - ### Battle Styles
   - #### Melee (Done)
@@ -217,243 +227,216 @@
   - [Soul Fire'd](https://www.curseforge.com/minecraft/mc-mods/soul-fire-d)
 
 ## Bosses/Mobs
-    Bosses
-        https://www.curseforge.com/minecraft/mc-mods/aquamirae
-        https://www.curseforge.com/minecraft/mc-mods/lendercataclysm
-        https://www.curseforge.com/minecraft/mc-mods/legendary-monsters
-        https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs
-            https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs-custom-bossbars
-        https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry
-        https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons
-        https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge
-        https://www.curseforge.com/minecraft/mc-mods/dungeon-now-loading
-        https://www.curseforge.com/minecraft/mc-mods/mutant-monsters
-            https://www.curseforge.com/minecraft/mc-mods/new-mutant-more
-        https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs
-        https://modrinth.com/mod/illage-and-spillage-respillaged
-        https://www.curseforge.com/minecraft/mc-mods/bossesrise
-        https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening
-        https://modrinth.com/mod/craft-of-the-wild-cotw
-        https://www.curseforge.com/minecraft/mc-mods/desert-behemoths-sandworms
-        https://www.curseforge.com/minecraft/mc-mods/dark-doppelganger
-        https://www.curseforge.com/minecraft/mc-mods/myths-n-legends
-        https://www.curseforge.com/minecraft/mc-mods/monster-expansion
-        https://www.curseforge.com/minecraft/mc-mods/terramity
-            https://www.curseforge.com/minecraft/mc-mods/astrality
-            https://www.curseforge.com/minecraft/mc-mods/mortality-a-terramity-addon
-            https://www.curseforge.com/minecraft/mc-mods/brutality-a-terramity-addon
-            https://www.curseforge.com/minecraft/mc-mods/lethality-a-terramity-addon
-        https://www.curseforge.com/minecraft/mc-mods/the-conjurer
-        https://www.curseforge.com/minecraft/mc-mods/fathomless-crimson
-
-
-
-        Terra Entity
-        
-    Mobs
-        https://www.curseforge.com/minecraft/mc-mods/alexs-mobs
-        https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge
-        https://www.curseforge.com/minecraft/mc-mods/naturalist
-        https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul
-        https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul
-        https://www.curseforge.com/minecraft/mc-mods/faunify
-        https://www.curseforge.com/minecraft/mc-mods/hybrid-aquatic
-        https://www.curseforge.com/minecraft/mc-mods/hybrid-birds
-        https://github.com/RexkUr/AdventureZ
-        https://www.curseforge.com/minecraft/mc-mods/hamsters
-        https://www.curseforge.com/minecraft/mc-mods/more-critters
-        https://www.curseforge.com/minecraft/mc-mods/critters-and-companions
-        https://www.curseforge.com/minecraft/mc-mods/companions-mod
-        https://www.curseforge.com/minecraft/mc-mods/knight-quest-reforged
-        https://modrinth.com/mod/collectors-caravan
-        https://www.curseforge.com/minecraft/mc-mods/riskofrain-mobs
-        https://www.curseforge.com/minecraft/mc-mods/born-in-chaos
-        https://www.curseforge.com/minecraft/mc-mods/mebahels-creatures-draugr
-        https://www.curseforge.com/minecraft/mc-mods/illager-invasion
-        https://www.curseforge.com/minecraft/mc-mods/the-root-of-fear
-        https://www.curseforge.com/minecraft/mc-mods/wither-reincarnated
-        https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy
-            https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-even-more-dragons
-        https://www.curseforge.com/minecraft/mc-mods/mythic-mounts-forge
-        https://www.curseforge.com/minecraft/mc-mods/from-the-shadow-reborn
-        https://www.curseforge.com/minecraft/mc-mods/ghost
-        https://www.curseforge.com/minecraft/mc-mods/exotic-birds
+- ### Bosses
+  - [Aquamirae](https://www.curseforge.com/minecraft/mc-mods/aquamirae)
+  - [L_Ender's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm)
+  - [Legendary Monsters](https://www.curseforge.com/minecraft/mc-mods/legendary-monsters)
+  - [EEEAB's Mobs](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs)
+    - [EEEAB's Mobs Custom Bossbars](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs-custom-bossbars)
+  - [Marium's Soulslike Weaponry](https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry)
+  - [Ice and Fire: Dragons](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
+  - [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge)
+  - [Dungeon Now Loading](https://www.curseforge.com/minecraft/mc-mods/dungeon-now-loading)
+  - [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)
+    - [New Mutant, More](https://www.curseforge.com/minecraft/mc-mods/new-mutant-more)
+  - [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)
+  - [Illage and Spillage: Respillaged](https://modrinth.com/mod/illage-and-spillage-respillaged)
+  - [Bosses'Rise](https://www.curseforge.com/minecraft/mc-mods/bossesrise)
+  - [Qliphoth Awakening](https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening)
+  - [Craft of the Wild](https://modrinth.com/mod/craft-of-the-wild-cotw)
+  - [Desert Behemoths: Sandworms](https://www.curseforge.com/minecraft/mc-mods/desert-behemoths-sandworms)
+  - [Dark Doppelganger](https://www.curseforge.com/minecraft/mc-mods/dark-doppelganger)
+  - [Myths and Legends](https://www.curseforge.com/minecraft/mc-mods/myths-n-legends)
+  - [Monster Expansion](https://www.curseforge.com/minecraft/mc-mods/monster-expansion)
+  - [Terramity](https://www.curseforge.com/minecraft/mc-mods/terramity)
+    - [Astrality](https://www.curseforge.com/minecraft/mc-mods/astrality)
+    - [Mortality: A Terramity Addon](https://www.curseforge.com/minecraft/mc-mods/mortality-a-terramity-addon)
+    - [Brutality: A Terramity Addon](https://www.curseforge.com/minecraft/mc-mods/brutality-a-terramity-addon)
+    - [Lethality: A Terramity Addon](https://www.curseforge.com/minecraft/mc-mods/lethality-a-terramity-addon)
+  - [The Conjurer](https://www.curseforge.com/minecraft/mc-mods/the-conjurer)
+  - [Fathomless Crimson](https://www.curseforge.com/minecraft/mc-mods/fathomless-crimson)
+  - Terra Entity
+- ### Mobs
+  - [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+  - [Friends and Foes](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
+  - [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist)
+  - [Enderman Overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)
+  - [Creeper Overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
+  - [Faunify](https://www.curseforge.com/minecraft/mc-mods/faunify)
+  - [Hybrid Aquatic](https://www.curseforge.com/minecraft/mc-mods/hybrid-aquatic)
+  - [Hybrid Birds](https://www.curseforge.com/minecraft/mc-mods/hybrid-birds)
+  - [AdventureZ](https://github.com/RexkUr/AdventureZ)
+  - [Hamsters](https://www.curseforge.com/minecraft/mc-mods/hamsters)
+  - [More Critters](https://www.curseforge.com/minecraft/mc-mods/more-critters)
+  - [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions)
+  - [Companions](https://www.curseforge.com/minecraft/mc-mods/companions-mod)
+  - [Knight Quest Reforged](https://www.curseforge.com/minecraft/mc-mods/knight-quest-reforged)
+  - [Collectors' Caravan](https://modrinth.com/mod/collectors-caravan)
+  - [Risk of Rain Mobs](https://www.curseforge.com/minecraft/mc-mods/riskofrain-mobs)
+  - [Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos)
+  - [Mebah'el's Creatures: Draugr](https://www.curseforge.com/minecraft/mc-mods/mebahels-creatures-draugr)
+  - [Illager Invasion](https://www.curseforge.com/minecraft/mc-mods/illager-invasion)
+  - [The Root of Fear](https://www.curseforge.com/minecraft/mc-mods/the-root-of-fear)
+  - [Wither Reincarnated](https://www.curseforge.com/minecraft/mc-mods/wither-reincarnated)
+  - [Dragon Mounts: Legacy](https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy)
+    - [Dragon Mounts: Even More Dragons](https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-even-more-dragons)
+  - [Mythic Mounts](https://www.curseforge.com/minecraft/mc-mods/mythic-mounts-forge)
+  - [From the Shadow: Reborn](https://www.curseforge.com/minecraft/mc-mods/from-the-shadow-reborn)
+  - [Ghost](https://www.curseforge.com/minecraft/mc-mods/ghost)
+  - [Exotic Birds](https://www.curseforge.com/minecraft/mc-mods/exotic-birds)
        
 ## Decoration
-    https://www.curseforge.com/minecraft/mc-mods/abyssal-decor
-    https://www.curseforge.com/minecraft/mc-mods/dramatic-doors
-    https://www.curseforge.com/minecraft/mc-mods/handcrafted
-    https://www.curseforge.com/minecraft/mc-mods/chipped
-    https://modrinth.com/mod/some-more-blocks/gallery
-    https://www.curseforge.com/minecraft/mc-mods/supplementaries-squared
-    https://www.curseforge.com/minecraft/mc-mods/supplementaries
-    https://modrinth.com/mod/amendments
-    https://www.curseforge.com/minecraft/mc-mods/diagonal-walls
-    https://www.curseforge.com/minecraft/mc-mods/diagonal-windows
-    https://www.curseforge.com/minecraft/mc-mods/diagonal-fences
-    https://www.curseforge.com/minecraft/mc-mods/excessive-building
-    https://www.curseforge.com/minecraft/mc-mods/building-but-better
-    https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn
-    https://www.curseforge.com/minecraft/mc-mods/beautify-decorate 
-    https://www.curseforge.com/minecraft/mc-mods/a-man-with-plushies
-    https://www.curseforge.com/minecraft/mc-mods/fairy-lights
-    https://www.curseforge.com/minecraft/mc-mods/blockus
-    https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum
-    https://www.curseforge.com/minecraft/mc-mods/fangs-textiles-and-trinkets
-    https://www.curseforge.com/minecraft/mc-mods/cluttered
-    https://www.curseforge.com/minecraft/mc-mods/macaws-stairs
-    https://www.curseforge.com/minecraft/mc-mods/macaws-paths-and-pavings
-    https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps
-    https://www.curseforge.com/minecraft/mc-mods/macaws-roofs
-    https://www.curseforge.com/minecraft/mc-mods/macaws-furniture
-    https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors
-    https://www.curseforge.com/minecraft/mc-mods/macaws-doors
-    https://www.curseforge.com/minecraft/mc-mods/macaws-windows
-    https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls
-    https://www.curseforge.com/minecraft/mc-mods/macaws-bridges
-    https://www.curseforge.com/minecraft/mc-mods/chimes
-    https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture
+- [Abyssal Decor](https://www.curseforge.com/minecraft/mc-mods/abyssal-decor)
+- [Dramatic Doors](https://www.curseforge.com/minecraft/mc-mods/dramatic-doors)
+- [Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted)
+- [Chipped](https://www.curseforge.com/minecraft/mc-mods/chipped)
+- [Some More Blocks](https://modrinth.com/mod/some-more-blocks/gallery)
+- [Supplementaries Squared](https://www.curseforge.com/minecraft/mc-mods/supplementaries-squared)
+- [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries)
+- [Amendments](https://modrinth.com/mod/amendments)
+- [Diagonal Walls](https://www.curseforge.com/minecraft/mc-mods/diagonal-walls)
+- [Diagonal Windows](https://www.curseforge.com/minecraft/mc-mods/diagonal-windows)
+- [Diagonal Fences](https://www.curseforge.com/minecraft/mc-mods/diagonal-fences)
+- [Excessive Building](https://www.curseforge.com/minecraft/mc-mods/excessive-building)
+- [Building But Better](https://www.curseforge.com/minecraft/mc-mods/building-but-better)
+- [Minecraft Comes Alive: Reborn](https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn)
+- [Beautify: Decorate](https://www.curseforge.com/minecraft/mc-mods/beautify-decorate)
+- [A Man with Plushies](https://www.curseforge.com/minecraft/mc-mods/a-man-with-plushies)
+- [Fairy Lights](https://www.curseforge.com/minecraft/mc-mods/fairy-lights)
+- [Blockus](https://www.curseforge.com/minecraft/mc-mods/blockus)
+- [Domum Ornamentum](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum)
+- [Fang's Textiles and Trinkets](https://www.curseforge.com/minecraft/mc-mods/fangs-textiles-and-trinkets)
+- [Cluttered](https://www.curseforge.com/minecraft/mc-mods/cluttered)
+- [Macaw's Stairs](https://www.curseforge.com/minecraft/mc-mods/macaws-stairs)
+- [Macaw's Paths and Pavings](https://www.curseforge.com/minecraft/mc-mods/macaws-paths-and-pavings)
+- [Macaw's Lights and Lamps](https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps)
+- [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs)
+- [Macaw's Furniture](https://www.curseforge.com/minecraft/mc-mods/macaws-furniture)
+- [Macaw's Trapdoors](https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors)
+- [Macaw's Doors](https://www.curseforge.com/minecraft/mc-mods/macaws-doors)
+- [Macaw's Windows](https://www.curseforge.com/minecraft/mc-mods/macaws-windows)
+- [Macaw's Fences and Walls](https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls)
+- [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges)
+- [Chimes](https://www.curseforge.com/minecraft/mc-mods/chimes)
+- [Valhelsia Furniture](https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture)
 
 ## Coremods
-    https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness
-    https://www.curseforge.com/minecraft/mc-mods/revive-me
-    https://www.curseforge.com/minecraft/mc-mods/replication
-    https://www.curseforge.com/minecraft/mc-mods/mining-master
-    https://www.curseforge.com/minecraft/mc-mods/cold-sweat
-    https://www.curseforge.com/minecraft/mc-mods/spice-of-life-onion
-    https://www.curseforge.com/minecraft/mc-mods/gravestone-mod
-    https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity
+- [Sanity: Descent into Madness](https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness)
+- [Revive Me](https://www.curseforge.com/minecraft/mc-mods/revive-me)
+- [Replication](https://www.curseforge.com/minecraft/mc-mods/replication)
+- [Mining Master](https://www.curseforge.com/minecraft/mc-mods/mining-master)
+- [Cold Sweat](https://www.curseforge.com/minecraft/mc-mods/cold-sweat)
+- [Spice of Life: Onion](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-onion)
+- [Gravestone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod)
+- [Gateways to Eternity](https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity)
 
-Fishing
-    https://modrinth.com/mod/tide
-    https://www.curseforge.com/minecraft/mc-mods/starcatcher
-    https://www.curseforge.com/minecraft/mc-mods/nether-depths-upgrade
-    https://www.curseforge.com/minecraft/mc-mods/fintastic
-    https://www.curseforge.com/minecraft/mc-mods/unusual-fish-mod
-    https://modrinth.com/mod/aquaculture
-    https://modrinth.com/datapack/tide-extra-compatibility
+## Fishing
+- [Tide](https://modrinth.com/mod/tide)
+- [Starcatcher](https://www.curseforge.com/minecraft/mc-mods/starcatcher)
+- [Nether's Delight: Nether Depths Upgrade](https://www.curseforge.com/minecraft/mc-mods/nether-depths-upgrade)
+- [Fintastic](https://www.curseforge.com/minecraft/mc-mods/fintastic)
+- [Unusual Fish Mod](https://www.curseforge.com/minecraft/mc-mods/unusual-fish-mod)
+- [Aquaculture](https://modrinth.com/mod/aquaculture)
+- [Tide Extra Compatibility](https://modrinth.com/datapack/tide-extra-compatibility)
 
-Create
-    https://www.curseforge.com/minecraft/mc-mods/copycats
-    https://www.curseforge.com/minecraft/mc-mods/hypertubes
-    https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails
-    https://www.curseforge.com/minecraft/mc-mods/testosterone
-    https://www.curseforge.com/minecraft/mc-mods/create-estrogen
-    https://www.curseforge.com/minecraft/mc-mods/createaddition
-    https://modrinth.com/mod/create-misc-and-things
+## Create
+- [Copycats+](https://www.curseforge.com/minecraft/mc-mods/copycats)
+- [Hypertubes](https://www.curseforge.com/minecraft/mc-mods/hypertubes)
+- [Create: Steam 'n' Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails)
+- [Testosterone](https://www.curseforge.com/minecraft/mc-mods/testosterone)
+- [Create: Estrogen](https://www.curseforge.com/minecraft/mc-mods/create-estrogen)
+- [Create Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition)
+- [Create: Misc and Things](https://modrinth.com/mod/create-misc-and-things)
 
-Fun
-    https://www.curseforge.com/minecraft/mc-mods/etched
-    https://www.curseforge.com/minecraft/mc-mods/simplehats
-    https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat
-    https://www.curseforge.com/minecraft/mc-mods/emotecraft-forge
-    https://www.curseforge.com/minecraft/mc-mods/emotetweaks-fork
-    https://www.curseforge.com/minecraft/mc-mods/accents
-    https://modrinth.com/mod/delicate-dyes
-    https://www.curseforge.com/minecraft/mc-mods/explorers-compass
-    https://www.curseforge.com/minecraft/mc-mods/natures-compass
-    https://modrinth.com/mod/automobility
-    https://www.curseforge.com/minecraft/mc-mods/demis-enigmatic-dice
+## Fun
+- [Etched](https://www.curseforge.com/minecraft/mc-mods/etched)
+- [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)
+- [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
+- [Emotecraft](https://www.curseforge.com/minecraft/mc-mods/emotecraft-forge)
+- [EmoteTweaks](https://www.curseforge.com/minecraft/mc-mods/emotetweaks-fork)
+- [Accents](https://www.curseforge.com/minecraft/mc-mods/accents)
+- [Delicate Dyes](https://modrinth.com/mod/delicate-dyes)
+- [Explorer's Compass](https://www.curseforge.com/minecraft/mc-mods/explorers-compass)
+- [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
+- [Automobility](https://modrinth.com/mod/automobility)
+- [Demi's Enigmatic Dice](https://www.curseforge.com/minecraft/mc-mods/demis-enigmatic-dice)
 
-Storage (done)
-    https://www.curseforge.com/minecraft/mc-mods/storage-racks
-    https://www.curseforge.com/minecraft/mc-mods/toms-storage
-    https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
-    https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
+## Storage (Done)
+- [Storage Racks](https://www.curseforge.com/minecraft/mc-mods/storage-racks)
+- [Tom's Simple Storage Mod](https://www.curseforge.com/minecraft/mc-mods/toms-storage)
+- [Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
+- [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks)
 
-Structures 
-    https://modrinth.com/mod/hobbit-hill-village
-    https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions
-    https://legacy.curseforge.com/minecraft/mc-mods/create-structures-arise
-    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise
-    https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas
-    https://www.curseforge.com/minecraft/mc-mods/idas
-    https://www.curseforge.com/minecraft/mc-mods/integrated-dungeons-arise
-    https://www.curseforge.com/minecraft/mc-mods/mo-structures
-    https://modrinth.com/mod/sky-whale-ship
-    https://legacy.curseforge.com/minecraft/mc-mods/sky-arena
-    https://legacy.curseforge.com/minecraft/mc-mods/ati-structures
-    https://modrinth.com/mod/spiral-tower-villages
-    https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl
-    https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns
-    https://modrinth.com/datapack/explorify
-    https://modrinth.com/datapack/cherry-monastery
-    https://legacy.curseforge.com/minecraft/mc-mods/explore-ruins-aether
-    https://www.curseforge.com/minecraft/mc-mods/integrated-cataclysm
-    https://www.curseforge.com/minecraft/mc-mods/structory
-    https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined
-    https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures
-    https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures
-    https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures
-    https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures
-    https://www.curseforge.com/minecraft/mc-mods/yungs-bridges
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-end-island
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons
-    https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge
-    https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures
-
-## Modpack Utils
-    Kubejs
-    Item Obliterator
-    Block Swap
-    CraftTweaker
-    Connector Sinytra
-    In Control!
-    Crash Asistant
-    https://www.curseforge.com/minecraft/mc-mods/structurify
-    https://www.curseforge.com/minecraft/mc-mods/spark
+## Structures
+- [Hobbit Hill Village](https://modrinth.com/mod/hobbit-hill-village)
+- [Giant Natural Additions](https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions)
+- [Create: Structures Arise](https://legacy.curseforge.com/minecraft/mc-mods/create-structures-arise)
+- [When Dungeons Arise](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise)
+- [When Dungeons Arise: Seven Seas](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas)
+- [Integrated Dungeons and Structures (IDAS)](https://www.curseforge.com/minecraft/mc-mods/idas)
+- [Integrated Dungeons and Arise](https://www.curseforge.com/minecraft/mc-mods/integrated-dungeons-arise)
+- [Mo' Structures](https://www.curseforge.com/minecraft/mc-mods/mo-structures)
+- [Sky Whale Ship](https://modrinth.com/mod/sky-whale-ship)
+- [Sky Arena](https://legacy.curseforge.com/minecraft/mc-mods/sky-arena)
+- [ATI Structures](https://legacy.curseforge.com/minecraft/mc-mods/ati-structures)
+- [Spiral Tower Villages](https://modrinth.com/mod/spiral-tower-villages)
+- [Dungeon Crawl](https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl)
+- [Dungeons and Taverns](https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns)
+- [Explorify](https://modrinth.com/datapack/explorify)
+- [Cherry Monastery](https://modrinth.com/datapack/cherry-monastery)
+- [Explore Ruins: Aether](https://legacy.curseforge.com/minecraft/mc-mods/explore-ruins-aether)
+- [Integrated Cataclysm](https://www.curseforge.com/minecraft/mc-mods/integrated-cataclysm)
+- [Structory](https://www.curseforge.com/minecraft/mc-mods/structory)
+- [Moog's Temples Reimagined](https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined)
+- [Moog's Soaring Structures](https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures)
+- [Moog's Nether Structures](https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures)
+- [Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures)
+- [Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures)
+- [YUNG's Bridges](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges)
+- [YUNG's Better Desert Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples)
+- [YUNG's Better Jungle Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples)
+- [YUNG's Better End Island](https://www.curseforge.com/minecraft/mc-mods/yungs-better-end-island)
+- [YUNG's Better Ocean Monuments](https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments)
+- [YUNG's Better Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds)
+- [YUNG's Better Nether Fortresses](https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses)
+- [YUNG's Better Dungeons](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons)
+- [YUNG's Better Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
+- [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures)
 
 ## Performance
-    https://www.curseforge.com/minecraft/mc-mods/ferritecore
-    https://www.curseforge.com/minecraft/mc-mods/radium-reforged
-    https://www.curseforge.com/minecraft/mc-mods/modernfix
-    https://www.curseforge.com/minecraft/mc-mods/entityculling
-    https://www.curseforge.com/minecraft/mc-mods/lazyyyyy
-    https://www.curseforge.com/minecraft/mc-mods/alltheleaks
-    https://www.curseforge.com/minecraft/mc-mods/immersive-optimization
-    https://www.curseforge.com/minecraft/mc-mods/c2me-au-naturel-edition
-    https://www.curseforge.com/minecraft/mc-mods/emeddium-au-naturel-edit
-    https://modrinth.com/mod/tmrv
-    https://modrinth.com/mod/accelerated-rendering-turned
-    https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer
+- [FerriteCore](https://www.curseforge.com/minecraft/mc-mods/ferritecore)
+- [Radium Reforged](https://www.curseforge.com/minecraft/mc-mods/radium-reforged)
+- [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix)
+- [Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+- [Lazyyyyy](https://www.curseforge.com/minecraft/mc-mods/lazyyyyy)
+- [All The Leaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks)
+- [Immersive Optimization](https://www.curseforge.com/minecraft/mc-mods/immersive-optimization)
+- [C2ME: Au Naturel Edition](https://www.curseforge.com/minecraft/mc-mods/c2me-au-naturel-edition)
+- [eMeddium: Au Naturel Edit](https://www.curseforge.com/minecraft/mc-mods/emeddium-au-naturel-edit)
+- [TMRV](https://modrinth.com/mod/tmrv)
+- [Accelerated Rendering Turned](https://modrinth.com/mod/accelerated-rendering-turned)
+- [Structure Layout Optimizer](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer)
 
-    ## Cooking/Farming
-    Farming
-        Farmers Delight
-        Croptopia
-    Cooking
+## Cooking/Farming
+### Farming
+- Farmer's Delight
+- Croptopia
 
-
-
-
-
-
-
-
-
-    https://www.curseforge.com/minecraft/mc-mods/lrs-dynamic-dungeon
-
-
-
-
+### Cooking
+- [LRS Dynamic Dungeon](https://www.curseforge.com/minecraft/mc-mods/lrs-dynamic-dungeon)
 
 ## Client
-    Advancement Plaques
-    Camera Overhaul
-    Emi
-    Jade
-    Eating Animation
-    Dynamic Crosshair
-    Shoulder Surfing Reloaded
-    Mouse Tweaks
-    Ambient Sounds
-    Sounds Physics
-    EmoteCraft
-    Chat Animation
-    https://modrinth.com/mod/perception
+- Advancement Plaques
+- Camera Overhaul
+- EMI
+- Jade
+- Eating Animation
+- Dynamic Crosshair
+- Shoulder Surfing Reloaded
+- Mouse Tweaks
+- Ambient Sounds
+- Sound Physics
+- EmoteCraft
+- Chat Animation
+- [Perception](https://modrinth.com/mod/perception)
 
