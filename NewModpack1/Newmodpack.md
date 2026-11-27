@@ -7,35 +7,35 @@
     sanity mod reconfig curse of abyss
     bunch dimensions into layers
 ## Dimension Stack:
-    aether
-    Beyond the clouds
-    Overworld
-    delvers beginning (custom dimensions)
-    2nd layer (custom)
-    undergarden
-    giants chalice custom
-    ocean dimension hot versions
-    transitional nether
-    nether
-    dinosaur dimension
-    frost world
-    frost ocean
-    transitional deep dark 
-    vertical ice dimension
-    the midnight
-    tatos
-    otherside
-    macabre
-    desert dimension ancient city 
-    underground abyss
-    deep void x deeper void
-    floating weirdness dimension
-    upside down gravity dimension
-    needs more content
-    liminal spaces maybe?
-    end ceilands
-    end
-    voidscape
+- Aether
+- Beyond the clouds
+- Overworld
+- delvers beginning (custom dimensions)
+- 2nd layer (custom)
+- undergarden
+- giants chalice custom
+- ocean dimension hot versions
+- transitional nether
+- nether
+- dinosaur dimension
+- frost world
+- frost ocean
+- transitional deep dark
+- vertical ice dimension
+- the midnight
+- tatos
+- otherside
+- macabre
+- desert dimension ancient city
+- underground abyss
+- deep void x deeper void
+- floating weirdness dimension
+- upside down gravity dimension
+- needs more content
+- liminal spaces maybe?
+- end ceilands
+- end
+- voidscape
 ## Dev
 - [Paxi](https://modrinth.com/mod/paxi)
 - [Feature Recycler](https://www.curseforge.com/minecraft/mc-mods/feature-recycler)
