@@ -7,32 +7,41 @@
     sanity mod reconfig curse of abyss
     bunch dimensions into layers
 ## Dimension Stack:
+### Surface
 - Aether
 - Beyond the clouds
 - Overworld
+### First Steps
 - delvers beginning (custom dimensions)
 - 2nd layer (custom)
 - undergarden
 - giants chalice custom
-- ocean dimension hot versions
+### Nether
 - transitional nether
 - nether
 - dinosaur dimension
+### Great Ocean
+- ocean dimension extra large 
+### Freeze World 
 - frost world
-- frost ocean
+- vertical ice cave dimension
 - transitional deep dark
-- vertical ice dimension
+### Deep Dark
+- Deeper Darker
+- Tatos
+### Midnight Zone
 - the midnight
-- tatos
-- otherside
+### Forsaken Lands
 - macabre
 - desert dimension ancient city
-- underground abyss
+- underground abyss from skylands mod
 - deep void x deeper void
+### Layer 8
 - floating weirdness dimension
 - upside down gravity dimension
 - needs more content
 - liminal spaces maybe?
+### The End
 - end ceilands
 - end
 - voidscape
