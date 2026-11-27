@@ -1,80 +1,81 @@
-Forge 47.4.0
-Terrain Generation (Done)
+# Forge 47.4.0
+## Terrain Generation (Done)
     https://www.curseforge.com/minecraft/mc-mods/terralith
     https://www.curseforge.com/minecraft/mc-mods/tectonic-au-naturel-edit
-Modpack theoreticals?
+## Modpack theoreticals?
     loot gets better the deeper layers you go?
     sanity mod reconfig curse of abyss
     bunch dimensions into layers
-Dev
+## Dev
     Paxi
     Feature Recycler 
-Overworld Biomes
-    https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone
-    https://www.curseforge.com/minecraft/mc-mods/natures-spirit
-    https://www.curseforge.com/minecraft/mc-mods/regions-unexplored
-    https://www.curseforge.com/minecraft/mc-mods/alexs-caves
-    https://www.curseforge.com/minecraft/mc-mods/galosphere
-    https://www.curseforge.com/minecraft/mc-mods/vanillabackport
-        https://www.curseforge.com/minecraft/mc-mods/vb-compat
-        https://modrinth.com/datapack/vb-x-ru
-        https://modrinth.com/datapack/vb-mob-variants-compat
-    https://www.curseforge.com/minecraft/mc-mods/quark
-    https://modrinth.com/mod/biome-dither
-    https://www.curseforge.com/minecraft/mc-mods/windsweptmod
-    https://www.curseforge.com/minecraft/mc-mods/treechop
-    https://www.curseforge.com/minecraft/mc-mods/autumnity
-    Let's Do Mods
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-beachparty
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-bloomingnature
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-candlelight-farm-charm-compat
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat
-        https://www.curseforge.com/minecraft/mc-mods/lets-do-lilis-lucky-lures
-    https://www.curseforge.com/minecraft/mc-mods/sleepy-hollows
-    https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys
-    https://www.curseforge.com/minecraft/mc-mods/ferdinands-flowers
-    https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes
-    https://www.curseforge.com/minecraft/mc-mods/dynamic-waters river go brrr
-Nether Biomes
-    https://www.curseforge.com/minecraft/mc-mods/betternether-forge
-    https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion
-    https://www.curseforge.com/minecraft/mc-mods/incendium
-    https://www.curseforge.com/minecraft/mc-mods/cinderscapes
-    https://modrinth.com/mod/biolith/versions?g=1.20.1&l=forge
-    https://www.curseforge.com/minecraft/mc-mods/nether-descent
+## Overworld Biomes
+- [Oh The Biomes We've Gone](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone)
+- [Nature's Spirit](https://www.curseforge.com/minecraft/mc-mods/natures-spirit)
+- [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
+- [Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves)
+- [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere)
+- [Vanilla Backport](https://www.curseforge.com/minecraft/mc-mods/vanillabackport)
+  - [VB Compat](https://www.curseforge.com/minecraft/mc-mods/vb-compat)
+  - [VB x RU](https://modrinth.com/datapack/vb-x-ru)
+  - [VB Mob Variants Compat](https://modrinth.com/datapack/vb-mob-variants-compat)
+- [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)
+- [Biome Dither](https://modrinth.com/mod/biome-dither)
+- [Windswept](https://www.curseforge.com/minecraft/mc-mods/windsweptmod)
+- [TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop)
+- [Autumnity](https://www.curseforge.com/minecraft/mc-mods/autumnity)
+- [Sleepy Hollows](https://www.curseforge.com/minecraft/mc-mods/sleepy-hollows)
+- [Project: Vibrant Journeys](https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys)
+- [Ferdinand's Flowers](https://www.curseforge.com/minecraft/mc-mods/ferdinands-flowers)
+- [YUNG's Cave Biomes](https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes)
+- [Dynamic Waters](https://www.curseforge.com/minecraft/mc-mods/dynamic-waters) - river go brrr
+## Let's Do Mods
+- [Let's Do: Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery)
+- [Let's Do: Herbal Brews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews)
+- [Let's Do: Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm)
+- [Let's Do: Beachparty](https://www.curseforge.com/minecraft/mc-mods/lets-do-beachparty)
+- [Let's Do: Brewery - Farm Charm Compat](https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat)
+- [Let's Do: BloomingNature](https://www.curseforge.com/minecraft/mc-mods/lets-do-bloomingnature)
+- [Let's Do: Meadow](https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow)
+- [Let's Do: Candlelight - Farm Charm Compat](https://www.curseforge.com/minecraft/mc-mods/lets-do-candlelight-farm-charm-compat)
+- [Let's Do: Bakery - Farm Charm Compat](https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat)
+- [Let's Do: Lili's Lucky Lures](https://www.curseforge.com/minecraft/mc-mods/lets-do-lilis-lucky-lures)
 
-End Biomes
-    https://www.curseforge.com/minecraft/mc-mods/betterend-forge
-    https://www.curseforge.com/minecraft/mc-mods/mofus-broken-constellation
-    https://www.curseforge.com/minecraft/mc-mods/the-outer-end
-    https://www.curseforge.com/minecraft/mc-mods/endergetic
+## Nether Biomes
+- [Better Nether](https://www.curseforge.com/minecraft/mc-mods/betternether-forge)
+- [Jaden's Nether Expansion](https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion)
+- [Incendium](https://www.curseforge.com/minecraft/mc-mods/incendium)
+- [Cinderscapes](https://www.curseforge.com/minecraft/mc-mods/cinderscapes)
+- [Biolith](https://modrinth.com/mod/biolith/versions?g=1.20.1&l=forge)
+- [Nether Descent](https://www.curseforge.com/minecraft/mc-mods/nether-descent)
 
-Other Dimensions
-    https://www.curseforge.com/minecraft/mc-mods/aether
-        https://www.curseforge.com/minecraft/mc-mods/deep-aether
-        https://www.curseforge.com/minecraft/mc-mods/aether-villages
-        https://www.curseforge.com/minecraft/mc-mods/aether-lost-content
-        https://www.curseforge.com/minecraft/mc-mods/aether-redux
-        https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging
-    https://www.curseforge.com/minecraft/mc-mods/deeperdarker
-    https://www.curseforge.com/minecraft/mc-mods/macabre
-    https://www.curseforge.com/minecraft/mc-mods/the-undergarden
-    https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest
-    https://modrinth.com/mod/minecells
-    https://modrinth.com/mod/the-bumblezone
-    https://modrinth.com/mod/immersive-portals-neoforge
-    https://modrinth.com/mod/infinite-abyss
-    https://www.curseforge.com/minecraft/mc-mods/blue-skies
-    https://modrinth.com/datapack/beyond-the-clouds
-    https://www.curseforge.com/minecraft/mc-mods/sky-lands
-    https://www.curseforge.com/minecraft/mc-mods/the-ceilands
-    https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss
-Dimension Stack:
+## End Biomes
+- [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)
+- [Mofu's Broken Constellation](https://www.curseforge.com/minecraft/mc-mods/mofus-broken-constellation)
+- [The Outer End](https://www.curseforge.com/minecraft/mc-mods/the-outer-end)
+- [The Endergetic Expansion](https://www.curseforge.com/minecraft/mc-mods/endergetic)
+
+## Other Dimensions
+- [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
+  - [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether)
+  - [Aether Villages](https://www.curseforge.com/minecraft/mc-mods/aether-villages)
+  - [Aether: Lost Content](https://www.curseforge.com/minecraft/mc-mods/aether-lost-content)
+  - [Aether Redux](https://www.curseforge.com/minecraft/mc-mods/aether-redux)
+  - [Aether Treasure Reforging](https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging)
+- [Deeper and Darker](https://www.curseforge.com/minecraft/mc-mods/deeperdarker)
+- [Macabre](https://www.curseforge.com/minecraft/mc-mods/macabre)
+- [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
+- [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+- [Mine Cells](https://modrinth.com/mod/minecells)
+- [The Bumblezone](https://modrinth.com/mod/the-bumblezone)
+- [Immersive Portals](https://modrinth.com/mod/immersive-portals-neoforge)
+- [Infinite Abyss](https://modrinth.com/mod/infinite-abyss)
+- [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
+- [Beyond the Clouds](https://modrinth.com/datapack/beyond-the-clouds)
+- [Sky Lands](https://www.curseforge.com/minecraft/mc-mods/sky-lands)
+- [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
+- [Lovecraft: Beyond the Abyss](https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss)
+## Dimension Stack:
     aether
     Beyond the clouds
     Overworld
@@ -104,118 +105,118 @@ Dimension Stack:
     end ceilands
     end
     voidscape
-Combat
-    Battle Styles
-        Melee: (Done)
-            Better Combat
-            Combat Roll
-            https://www.curseforge.com/minecraft/mc-mods/shield-expansion
-            https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded
-            Weapons: (Done)
-                https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry
-                https://www.curseforge.com/minecraft/mc-mods/dixtas-armory
-                https://www.curseforge.com/minecraft/mc-mods/roe-weapons
-                https://www.curseforge.com/minecraft/mc-mods/tinkers-construct
-                    Addons:
-                    https://legacy.curseforge.com/minecraft/mc-mods/constructs-casting
-            Unique Weapons: (Done)
-                https://www.curseforge.com/minecraft/mc-mods/simply-swords
-                https://www.curseforge.com/minecraft/mc-mods/simply-more
-                https://www.curseforge.com/minecraft/mc-mods/nenufars-swords-weapons
-                https://www.curseforge.com/minecraft/mc-mods/tugkandemans-weaponry-reforged
-                https://modrinth.com/mod/l2weaponry
-                https://www.curseforge.com/minecraft/mc-mods/celestisynth
-        Magic: (For The Most Part Done.)
-            Irons Spells And Spellbooks (Premade Spells)
-                Addons:
-                https://legacy.curseforge.com/minecraft/mc-mods/unified-combat
-                https://legacy.curseforge.com/minecraft/mc-mods/refinedrains-spells
-                https://legacy.curseforge.com/minecraft/mc-mods/hazen-n-stuff
-                https://legacy.curseforge.com/minecraft/mc-mods/alshanexs-familiars
-                https://legacy.curseforge.com/minecraft/mc-mods/cataclysm-spellbooks
-                https://legacy.curseforge.com/minecraft/texture-packs/irons-spells-weapons-reimagined
-                https://legacy.curseforge.com/minecraft/mc-mods/to-tweaks-irons-spells
-                https://legacy.curseforge.com/minecraft/mc-mods/ice-and-fire-spellbooks
-                https://legacy.curseforge.com/minecraft/mc-mods/magic-circles-isas-addon
-                https://legacy.curseforge.com/minecraft/mc-mods/gtbcs-geomancy-plus
-                https://legacy.curseforge.com/minecraft/mc-mods/illage-and-spell-age
-                https://legacy.curseforge.com/minecraft/mc-mods/deeper-and-darker-spellbooks
-                https://legacy.curseforge.com/minecraft/mc-mods/alexs-caves-spellbooks
-            Ars Nouveau (Spell Creation)
-                Addons:
-                https://legacy.curseforge.com/minecraft/mc-mods/not-enough-glyphs
-                https://legacy.curseforge.com/minecraft/mc-mods/hex-ars-linker
-                https://legacy.curseforge.com/minecraft/mc-mods/adams-ars-plus
-                https://legacy.curseforge.com/minecraft/mc-mods/ars-elemental
-                https://legacy.curseforge.com/minecraft/mc-mods/ars-creo
-                https://legacy.curseforge.com/minecraft/mc-mods/tome-of-blood-rebirth
-                https://legacy.curseforge.com/minecraft/mc-mods/ars-ocultas
-                https://www.curseforge.com/minecraft/mc-mods/ars-scalaes
-                https://www.curseforge.com/minecraft/mc-mods/ars-knightsnmages
-            Enchanted Witchcraft (Witchery)
-            Occultism (Demon Wife = Best Wife) (Cult)
-            Blood Magic (Blood Magic)
-                Addons:
-                https://legacy.curseforge.com/minecraft/mc-mods/animus
-            Goety (Cult)
-                Addons:
-                https://legacy.curseforge.com/minecraft/mc-mods/goety-awaken
-                https://legacy.curseforge.com/minecraft/mc-mods/goety-spillage
-                https://legacy.curseforge.com/minecraft/mc-mods/goety-cataclysm
-                https://legacy.curseforge.com/minecraft/mc-mods/goety-twilight
-                https://www.curseforge.com/minecraft/mc-mods/goety-iron
-            Hex Casting (Spell Creation)
-            Forbidden And Arcanus(debatable) 
-            Malum (Dark Magic)
-            Spectrum (Color Magic ) (Similar to botania)
-            Botania (Kinda Had to)
-            Scriptor Magicae (Spell Creation)
-            Thaumcraft (YES)
-            https://www.curseforge.com/minecraft/mc-mods/hexerei
-            https://modrinth.com/mod/etheria
-                Addons:
-                https://www.curseforge.com/minecraft/mc-mods/etheria-botania-integration
-        Ranged:(Done)
-            https://www.curseforge.com/minecraft/mc-mods/l2-archery
-            https://www.curseforge.com/minecraft/mc-mods/archers-paradox
-    Ores:(Done)
-        https://www.curseforge.com/minecraft/mc-mods/mythicmetals
-        https://www.curseforge.com/minecraft/mc-mods/oreganized
-        https://www.curseforge.com/minecraft/mc-mods/epic-paladins
-        https://www.curseforge.com/minecraft/mc-mods/tohiro-ores
-    Curios (Done)
-        https://www.curseforge.com/minecraft/mc-mods/relics-mod
-        https://www.curseforge.com/minecraft/mc-mods/more-relics
-        https://www.curseforge.com/minecraft/mc-mods/artifacts
-        https://www.curseforge.com/minecraft/mc-mods/rar-compat
-        https://www.curseforge.com/minecraft/mc-mods/rac-compat
-        https://www.curseforge.com/minecraft/mc-mods/ram-compat
-        https://legacy.curseforge.com/minecraft/mc-mods/more-artifacts
-        https://modrinth.com/mod/moonstone
-        https://legacy.curseforge.com/minecraft/mc-mods/nameless-trinkets
-        https://www.curseforge.com/minecraft/mc-mods/terra-curio
-        https://legacy.curseforge.com/minecraft/mc-mods/unique-accessories
-        https://legacy.curseforge.com/minecraft/mc-mods/enigmatic-legacy
-        https://www.curseforge.com/minecraft/mc-mods/enigmatic-addons
-        https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations
-        https://www.curseforge.com/minecraft/mc-mods/celestial-artifacts
-        https://www.curseforge.com/minecraft/mc-mods/l2-artifacts
-        https://www.curseforge.com/minecraft/mc-mods/curse-of-pandora
-        https://legacy.curseforge.com/minecraft/mc-mods/chromatic-arsenal
-    Enchantments
-        https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter
-        https://www.curseforge.com/minecraft/mc-mods/majo-spell-enchantment
-        https://www.curseforge.com/minecraft/mc-mods/mo-enchantments
-        https://legacy.curseforge.com/minecraft/mc-mods/more-curses
-        https://www.curseforge.com/minecraft/mc-mods/just-a-lot-more-enchantments
-        https://www.curseforge.com/minecraft/mc-mods/additional-enchantments
-        https://www.curseforge.com/minecraft/mc-mods/celestial-enchantments
-        https://www.curseforge.com/minecraft/mc-mods/l2-complements
-        https://legacy.curseforge.com/minecraft/mc-mods/ensorcellation
-        https://www.curseforge.com/minecraft/mc-mods/allurement
-        https://www.curseforge.com/minecraft/mc-mods/soul-fire-d
+## Combat
+- ### Battle Styles
+  - #### Melee (Done)
+    - Better Combat
+    - Combat Roll
+    - [Shield Expansion](https://www.curseforge.com/minecraft/mc-mods/shield-expansion)
+    - [Mine and Slash: Reloaded](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
+    - ##### Weapons (Done)
+      - [Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry)
+      - [Dixta's Armory](https://www.curseforge.com/minecraft/mc-mods/dixtas-armory)
+      - [Roe Weapons](https://www.curseforge.com/minecraft/mc-mods/roe-weapons)
+      - [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)
+        - ##### Addons
+          - [Construct's Casting](https://legacy.curseforge.com/minecraft/mc-mods/constructs-casting)
+    - ##### Unique Weapons (Done)
+      - [Simply Swords](https://www.curseforge.com/minecraft/mc-mods/simply-swords)
+      - [Simply More](https://www.curseforge.com/minecraft/mc-mods/simply-more)
+      - [NenuFar's Swords and Weapons](https://www.curseforge.com/minecraft/mc-mods/nenufars-swords-weapons)
+      - [TugkaNdeMan's Weaponry: Reforged](https://www.curseforge.com/minecraft/mc-mods/tugkandemans-weaponry-reforged)
+      - [L2 Weaponry](https://modrinth.com/mod/l2weaponry)
+      - [Celestisynth](https://www.curseforge.com/minecraft/mc-mods/celestisynth)
+  - #### Magic (For the Most Part Done)
+    - ##### Iron's Spells and Spellbooks (Premade Spells)
+      - **Addons**
+        - [Unified Combat](https://legacy.curseforge.com/minecraft/mc-mods/unified-combat)
+        - [Refined Rain's Spells](https://legacy.curseforge.com/minecraft/mc-mods/refinedrains-spells)
+        - [Hazen 'N Stuff](https://legacy.curseforge.com/minecraft/mc-mods/hazen-n-stuff)
+        - [Alshanex's Familiars](https://legacy.curseforge.com/minecraft/mc-mods/alshanexs-familiars)
+        - [Cataclysm Spellbooks](https://legacy.curseforge.com/minecraft/mc-mods/cataclysm-spellbooks)
+        - [Iron's Spells Weapons Reimagined](https://legacy.curseforge.com/minecraft/texture-packs/irons-spells-weapons-reimagined)
+        - [To Tweaks: Iron's Spells](https://legacy.curseforge.com/minecraft/mc-mods/to-tweaks-irons-spells)
+        - [Ice and Fire Spellbooks](https://legacy.curseforge.com/minecraft/mc-mods/ice-and-fire-spellbooks)
+        - [Magic Circles: ISA's Addon](https://legacy.curseforge.com/minecraft/mc-mods/magic-circles-isas-addon)
+        - [GTBC's Geomancy Plus](https://legacy.curseforge.com/minecraft/mc-mods/gtbcs-geomancy-plus)
+        - [Illage and Spell-age](https://legacy.curseforge.com/minecraft/mc-mods/illage-and-spell-age)
+        - [Deeper and Darker Spellbooks](https://legacy.curseforge.com/minecraft/mc-mods/deeper-and-darker-spellbooks)
+        - [Alex's Caves Spellbooks](https://legacy.curseforge.com/minecraft/mc-mods/alexs-caves-spellbooks)
+    - ##### Ars Nouveau (Spell Creation)
+      - **Addons**
+        - [Not Enough Glyphs](https://legacy.curseforge.com/minecraft/mc-mods/not-enough-glyphs)
+        - [Hex: Ars Linker](https://legacy.curseforge.com/minecraft/mc-mods/hex-ars-linker)
+        - [Adams Ars Plus](https://legacy.curseforge.com/minecraft/mc-mods/adams-ars-plus)
+        - [Ars Elemental](https://legacy.curseforge.com/minecraft/mc-mods/ars-elemental)
+        - [Ars Creo](https://legacy.curseforge.com/minecraft/mc-mods/ars-creo)
+        - [Tome of Blood: Rebirth](https://legacy.curseforge.com/minecraft/mc-mods/tome-of-blood-rebirth)
+        - [Ars Ocultas](https://legacy.curseforge.com/minecraft/mc-mods/ars-ocultas)
+        - [Ars Scalaes](https://www.curseforge.com/minecraft/mc-mods/ars-scalaes)
+        - [Ars Knights & Mages](https://www.curseforge.com/minecraft/mc-mods/ars-knightsnmages)
+    - Enchanted Witchcraft (Witchery)
+    - Occultism (Demon Wife = Best Wife) (Cult)
+    - ##### Blood Magic
+      - **Addons**
+        - [Animus](https://legacy.curseforge.com/minecraft/mc-mods/animus)
+    - ##### Goety (Cult)
+      - **Addons**
+        - [Goety: Awakening](https://legacy.curseforge.com/minecraft/mc-mods/goety-awaken)
+        - [Goety: Spillage](https://legacy.curseforge.com/minecraft/mc-mods/goety-spillage)
+        - [Goety: Cataclysm](https://legacy.curseforge.com/minecraft/mc-mods/goety-cataclysm)
+        - [Goety: Twilight](https://legacy.curseforge.com/minecraft/mc-mods/goety-twilight)
+        - [Goety & Iron](https://www.curseforge.com/minecraft/mc-mods/goety-iron)
+    - Hex Casting (Spell Creation)
+    - Forbidden and Arcanus (Debatable)
+    - Malum (Dark Magic)
+    - Spectrum (Color Magic) (Similar to Botania)
+    - Botania (Kinda Had to)
+    - Scriptor Magicae (Spell Creation)
+    - Thaumcraft (YES)
+    - [Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei)
+    - [Etheria](https://modrinth.com/mod/etheria)
+      - **Addons**
+        - [Etheria: Botania Integration](https://www.curseforge.com/minecraft/mc-mods/etheria-botania-integration)
+  - #### Ranged (Done)
+    - [L2 Archery](https://www.curseforge.com/minecraft/mc-mods/l2-archery)
+    - [Archer's Paradox](https://www.curseforge.com/minecraft/mc-mods/archers-paradox)
+- ### Ores (Done)
+  - [Mythic Metals](https://www.curseforge.com/minecraft/mc-mods/mythicmetals)
+  - [Oreganized](https://www.curseforge.com/minecraft/mc-mods/oreganized)
+  - [Epic Paladins](https://www.curseforge.com/minecraft/mc-mods/epic-paladins)
+  - [Tohiro Ores](https://www.curseforge.com/minecraft/mc-mods/tohiro-ores)
+- ### Curios (Done)
+  - [Relics](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
+  - [More Relics](https://www.curseforge.com/minecraft/mc-mods/more-relics)
+  - [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
+  - [RAR Compat](https://www.curseforge.com/minecraft/mc-mods/rar-compat)
+  - [RAC Compat](https://www.curseforge.com/minecraft/mc-mods/rac-compat)
+  - [RAM Compat](https://www.curseforge.com/minecraft/mc-mods/ram-compat)
+  - [More Artifacts](https://legacy.curseforge.com/minecraft/mc-mods/more-artifacts)
+  - [Moonstone](https://modrinth.com/mod/moonstone)
+  - [Nameless Trinkets](https://legacy.curseforge.com/minecraft/mc-mods/nameless-trinkets)
+  - [Terra Curio](https://www.curseforge.com/minecraft/mc-mods/terra-curio)
+  - [Unique Accessories](https://legacy.curseforge.com/minecraft/mc-mods/unique-accessories)
+  - [Enigmatic Legacy](https://legacy.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
+  - [Enigmatic Addons](https://www.curseforge.com/minecraft/mc-mods/enigmatic-addons)
+  - [Reliquary Reincarnations](https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations)
+  - [Celestial Artifacts](https://www.curseforge.com/minecraft/mc-mods/celestial-artifacts)
+  - [L2 Artifacts](https://www.curseforge.com/minecraft/mc-mods/l2-artifacts)
+  - [Curse of Pandora](https://www.curseforge.com/minecraft/mc-mods/curse-of-pandora)
+  - [Chromatic Arsenal](https://legacy.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
+- ### Enchantments
+  - [Enchantment Limiter](https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter)
+  - [Majo Spell Enchantment](https://www.curseforge.com/minecraft/mc-mods/majo-spell-enchantment)
+  - [Mo' Enchantments](https://www.curseforge.com/minecraft/mc-mods/mo-enchantments)
+  - [More Curses](https://legacy.curseforge.com/minecraft/mc-mods/more-curses)
+  - [Just a Lot More Enchantments](https://www.curseforge.com/minecraft/mc-mods/just-a-lot-more-enchantments)
+  - [Additional Enchantments](https://www.curseforge.com/minecraft/mc-mods/additional-enchantments)
+  - [Celestial Enchantments](https://www.curseforge.com/minecraft/mc-mods/celestial-enchantments)
+  - [L2 Complements](https://www.curseforge.com/minecraft/mc-mods/l2-complements)
+  - [Ensorcellation](https://legacy.curseforge.com/minecraft/mc-mods/ensorcellation)
+  - [Allurement](https://www.curseforge.com/minecraft/mc-mods/allurement)
+  - [Soul Fire'd](https://www.curseforge.com/minecraft/mc-mods/soul-fire-d)
 
-Bosses/Mobs
+## Bosses/Mobs
     Bosses
         https://www.curseforge.com/minecraft/mc-mods/aquamirae
         https://www.curseforge.com/minecraft/mc-mods/lendercataclysm
@@ -278,7 +279,7 @@ Bosses/Mobs
         https://www.curseforge.com/minecraft/mc-mods/ghost
         https://www.curseforge.com/minecraft/mc-mods/exotic-birds
        
-Decoration
+## Decoration
     https://www.curseforge.com/minecraft/mc-mods/abyssal-decor
     https://www.curseforge.com/minecraft/mc-mods/dramatic-doors
     https://www.curseforge.com/minecraft/mc-mods/handcrafted
@@ -313,7 +314,7 @@ Decoration
     https://www.curseforge.com/minecraft/mc-mods/chimes
     https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture
 
-Coremods
+## Coremods
     https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness
     https://www.curseforge.com/minecraft/mc-mods/revive-me
     https://www.curseforge.com/minecraft/mc-mods/replication
@@ -396,7 +397,7 @@ Structures
     https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge
     https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures
 
-Modpack Utils
+## Modpack Utils
     Kubejs
     Item Obliterator
     Block Swap
@@ -407,7 +408,7 @@ Modpack Utils
     https://www.curseforge.com/minecraft/mc-mods/structurify
     https://www.curseforge.com/minecraft/mc-mods/spark
 
-Performance
+## Performance
     https://www.curseforge.com/minecraft/mc-mods/ferritecore
     https://www.curseforge.com/minecraft/mc-mods/radium-reforged
     https://www.curseforge.com/minecraft/mc-mods/modernfix
@@ -421,7 +422,7 @@ Performance
     https://modrinth.com/mod/accelerated-rendering-turned
     https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer
 
-    Cooking/Farming
+    ## Cooking/Farming
     Farming
         Farmers Delight
         Croptopia
@@ -441,7 +442,7 @@ Performance
 
 
 
-Client
+## Client
     Advancement Plaques
     Camera Overhaul
     Emi
