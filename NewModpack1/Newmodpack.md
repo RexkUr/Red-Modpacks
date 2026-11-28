@@ -7,6 +7,8 @@
     loot gets better the deeper layers you go?
     sanity mod reconfig curse of abyss
     bunch dimensions into layers
+  ### todo list
+  - rebuild/recode beyond the abyss
 ## Dimension Stack:
 ### Surface
 - Aether
@@ -116,11 +118,13 @@
 - [Deeper and Darker](https://www.curseforge.com/minecraft/mc-mods/deeperdarker)
 - [aquatica](https://www.curseforge.com/minecraft/mc-mods/aquaticamod)
 - [Macabre](https://www.curseforge.com/minecraft/mc-mods/macabre)
+  -  [macabre optimization](https://www.curseforge.com/minecraft/mc-mods/macabre-fixes-and-optimizations-patch)
 - [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
 - [Mine Cells](https://modrinth.com/mod/minecells)
 - [The Bumblezone](https://modrinth.com/mod/the-bumblezone)
 - [Immersive Portals](https://modrinth.com/mod/immersive-portals-neoforge)
 - [Infinite Abyss](https://modrinth.com/mod/infinite-abyss)
+- [The Abyss](https://www.curseforge.com/minecraft/mc-mods/theabyss)
 - [Fluorite: The Realm of Dreams](https://www.curseforge.com/minecraft/mc-mods/fluorite-the-realm-of-dreams)
 - [Sky Lands](https://www.curseforge.com/minecraft/mc-mods/sky-lands)
 - [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
