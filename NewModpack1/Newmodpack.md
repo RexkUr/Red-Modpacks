@@ -56,6 +56,7 @@
 - [Crash Assistant](https://www.curseforge.com/minecraft/mc-mods/crash-assistant)
 - [Structurify](https://www.curseforge.com/minecraft/mc-mods/structurify)
 - [Spark](https://www.curseforge.com/minecraft/mc-mods/spark)
+- [Dimensional Teleport](https://www.curseforge.com/minecraft/mc-mods/dimension-teleport)
 ## Overworld Biomes
 - [Oh The Biomes We've Gone](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone)
 - [Nature's Spirit](https://www.curseforge.com/minecraft/mc-mods/natures-spirit)
@@ -110,6 +111,7 @@
   - [Aether Redux](https://www.curseforge.com/minecraft/mc-mods/aether-redux)
   - [Aether Treasure Reforging](https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging)
 - [Deeper and Darker](https://www.curseforge.com/minecraft/mc-mods/deeperdarker)
+- [aquatica](https://www.curseforge.com/minecraft/mc-mods/aquaticamod)
 - [Macabre](https://www.curseforge.com/minecraft/mc-mods/macabre)
 - [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
 - [Mine Cells](https://modrinth.com/mod/minecells)
@@ -120,6 +122,7 @@
 - [Sky Lands](https://www.curseforge.com/minecraft/mc-mods/sky-lands)
 - [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
 - [Lovecraft: Beyond the Abyss](https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss)
+- [voidscape](https://www.curseforge.com/minecraft/mc-mods/voidscape) might remove depends on how i see fit
 
 ## Combat
 - ### Battle Styles
@@ -430,6 +433,7 @@
 
 ### Cooking
 - [LRS Dynamic Dungeon](https://www.curseforge.com/minecraft/mc-mods/lrs-dynamic-dungeon)
+- https://www.curseforge.com/minecraft/mc-mods/confluence
 
 ## Client
 - Advancement Plaques
