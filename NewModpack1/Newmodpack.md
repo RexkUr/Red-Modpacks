@@ -9,7 +9,7 @@
 ## Dimension Stack:
 ### Surface
 - Aether
-- Beyond the clouds
+- Fluorite: The Realm of Dreams
 - Overworld
 ### First Steps
 - delvers beginning (custom dimensions)
@@ -118,7 +118,7 @@
 - [Immersive Portals](https://modrinth.com/mod/immersive-portals-neoforge)
 - [Infinite Abyss](https://modrinth.com/mod/infinite-abyss)
 - [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
-- [Beyond the Clouds](https://modrinth.com/datapack/beyond-the-clouds)
+- [Fluorite: The Realm of Dreams](https://www.curseforge.com/minecraft/mc-mods/fluorite-the-realm-of-dreams)
 - [Sky Lands](https://www.curseforge.com/minecraft/mc-mods/sky-lands)
 - [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
 - [Lovecraft: Beyond the Abyss](https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss)
