@@ -1,6 +1,7 @@
 # Forge 47.4.0
 ## Terrain Generation (Done)
 - [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith)
+  - [terratree](https://www.curseforge.com/minecraft/mc-mods/terratree)
 - [Tectonic: Au Naturel Edit](https://www.curseforge.com/minecraft/mc-mods/tectonic-au-naturel-edit)
 ## Modpack theoreticals?
     loot gets better the deeper layers you go?
@@ -70,7 +71,6 @@
 - [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)
 - [Biome Dither](https://modrinth.com/mod/biome-dither)
 - [Windswept](https://www.curseforge.com/minecraft/mc-mods/windsweptmod)
-- [TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop)
 - [Autumnity](https://www.curseforge.com/minecraft/mc-mods/autumnity)
 - [Sleepy Hollows](https://www.curseforge.com/minecraft/mc-mods/sleepy-hollows)
 - [Project: Vibrant Journeys](https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys)
@@ -93,7 +93,7 @@
 - [Better Nether](https://www.curseforge.com/minecraft/mc-mods/betternether-forge)
 - [Jaden's Nether Expansion](https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion)
 - [Incendium](https://www.curseforge.com/minecraft/mc-mods/incendium)
-- [Cinderscapes](https://www.curseforge.com/minecraft/mc-mods/cinderscapes)
+- [Cinderscapes](https://www.curseforge.com/minecraft/mc-mods/cinderscapes-forged-dawn)
 - [Biolith](https://modrinth.com/mod/biolith/versions?g=1.20.1&l=forge)
 - [Nether Descent](https://www.curseforge.com/minecraft/mc-mods/nether-descent)
 
@@ -449,4 +449,5 @@
 - EmoteCraft
 - Chat Animation
 - [Perception](https://modrinth.com/mod/perception)
+- [TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop)
 
