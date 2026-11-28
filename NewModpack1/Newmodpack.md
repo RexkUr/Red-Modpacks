@@ -13,9 +13,8 @@
 - Overworld
 ### First Steps
 - delvers beginning (custom dimensions)
-- 2nd layer (custom)
+- Root Dimension
 - undergarden
-- giants chalice custom
 ### Nether
 - transitional nether
 - nether
@@ -36,11 +35,11 @@
 - desert dimension ancient city
 - underground abyss from skylands mod
 - deep void x deeper void
-### Layer 8
-- floating weirdness dimension
-- upside down gravity dimension
-- needs more content
-- liminal spaces maybe?
+### The Break
+- The Colossus (Giant Robot World / Reversed Gravity)
+- The Fracture (Unstable Gravity / Floating Rock Formations)
+- Antipode (Gravity Split at Midpoint)
+- The Infinite Construct (Infinity Castle)
 ### The End
 - end ceilands
 - end
