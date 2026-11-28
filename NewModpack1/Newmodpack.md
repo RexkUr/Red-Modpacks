@@ -29,8 +29,10 @@
 ### Deep Dark
 - Deeper Darker
 - Tatos
+- The Sift
 ### Midnight Zone
 - the midnight
+- Valoria
 ### Forsaken Lands
 - macabre
 - desert dimension ancient city
@@ -77,6 +79,7 @@
 - [Ferdinand's Flowers](https://www.curseforge.com/minecraft/mc-mods/ferdinands-flowers)
 - [YUNG's Cave Biomes](https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes)
 - [Dynamic Waters](https://www.curseforge.com/minecraft/mc-mods/dynamic-waters) - river go brrr
+- [Darker Depths](https://www.curseforge.com/minecraft/mc-mods/darker-depths)
 ## Let's Do Mods
 - [Let's Do: Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery)
 - [Let's Do: Herbal Brews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews)
@@ -123,6 +126,8 @@
 - [The Ceilands](https://www.curseforge.com/minecraft/mc-mods/the-ceilands)
 - [Lovecraft: Beyond the Abyss](https://www.curseforge.com/minecraft/mc-mods/lovecraft-beyond-the-abyss)
 - [voidscape](https://www.curseforge.com/minecraft/mc-mods/voidscape) might remove depends on how i see fit
+- [Valoria](https://www.curseforge.com/minecraft/mc-mods/valoria)
+- [The Sift](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift)
 
 ## Combat
 - ### Battle Styles
