@@ -9,6 +9,7 @@
     bunch dimensions into layers
   ### todo list
   - rebuild/recode beyond the abyss
+  - create enchantment tablets for enchanting items as alternative to immersive enchanting and ancient books
 ## Dimension Stack:
 ### Surface
 - Aether
@@ -115,6 +116,7 @@
   - [Aether: Lost Content](https://www.curseforge.com/minecraft/mc-mods/aether-lost-content)
   - [Aether Redux](https://www.curseforge.com/minecraft/mc-mods/aether-redux)
   - [Aether Treasure Reforging](https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging)
+  - [aether mobs reborn](https://www.curseforge.com/minecraft/mc-mods/aether-bedrock-mobs-reborn)
 - [Deeper and Darker](https://www.curseforge.com/minecraft/mc-mods/deeperdarker)
 - [aquatica](https://www.curseforge.com/minecraft/mc-mods/aquaticamod)
 - [Macabre](https://www.curseforge.com/minecraft/mc-mods/macabre)
