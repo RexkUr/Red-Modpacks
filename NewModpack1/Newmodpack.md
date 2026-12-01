@@ -144,7 +144,6 @@
     - [Mine and Slash: Reloaded](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
     - ##### Weapons (Done)
       - [Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry)
-      - [Dixta's Armory](https://www.curseforge.com/minecraft/mc-mods/dixtas-armory)
       - [Roe Weapons](https://www.curseforge.com/minecraft/mc-mods/roe-weapons)
       - [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)
         - ##### Addons
@@ -159,6 +158,18 @@
   - #### Magic (For the Most Part Done)
     - ##### Iron's Spells and Spellbooks (Premade Spells)
       - **Addons**
+        - [Elemental Synergies](https://www.curseforge.com/minecraft/mc-mods/elemental-synergies)
+        - [Bielgg's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/bielggs-spells-addon)
+        - [Somake Spells: Iron's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon)
+        - [Frozen Dominion Spells](https://www.curseforge.com/minecraft/mc-mods/frozen-dominion-spells)
+        - [Aether Spellbooks](https://www.curseforge.com/minecraft/mc-mods/aether-spellbooks)
+        - [Eclipse Arcana: Iron's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/eclipse-arcana-irons-spells-addon)
+        - [Construct's Casting](https://www.curseforge.com/minecraft/mc-mods/constructs-casting)
+        - [Winds Spellbooks: Iron's Spells 'n Spellbooks Addon](https://www.curseforge.com/minecraft/mc-mods/winds-spellbooks-irons-spells-n-spellbooks-addon)
+        - [Apprentice's Codex](https://www.curseforge.com/minecraft/mc-mods/apprentices-codex)
+        - [Iron's Spells 'n Anti-Magic Unleashed](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-anti-magic-unleashed)
+        - [Apex Arcana: Iron's Spells 'n Spellbooks Addon](https://www.curseforge.com/minecraft/mc-mods/apex-arcana-irons-spells-n-spellbooks-addon)
+        - [Magic from the East](https://www.curseforge.com/minecraft/mc-mods/magic-from-the-east)
         - [Unified Combat](https://legacy.curseforge.com/minecraft/mc-mods/unified-combat)
         - [Refined Rain's Spells](https://legacy.curseforge.com/minecraft/mc-mods/refinedrains-spells)
         - [Hazen 'N Stuff](https://legacy.curseforge.com/minecraft/mc-mods/hazen-n-stuff)
@@ -234,10 +245,13 @@
   - [Curse of Pandora](https://www.curseforge.com/minecraft/mc-mods/curse-of-pandora)
   - [Chromatic Arsenal](https://legacy.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
 - ### Enchantments
-  - [Enchantment Limiter](https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter)
+  - [Immersive Enchanting](https://www.curseforge.com/minecraft/mc-mods/immersive-enchanting)
+  - [TonsOfEnchants](https://www.curseforge.com/minecraft/mc-mods/tonsofenchants)
+  - [Enchantment Limiter](https://www.curseforge.com/minecraft/mc-mods/enchantment-limiter-fork)
   - [Majo Spell Enchantment](https://www.curseforge.com/minecraft/mc-mods/majo-spell-enchantment)
   - [Mo' Enchantments](https://www.curseforge.com/minecraft/mc-mods/mo-enchantments)
   - [More Curses](https://legacy.curseforge.com/minecraft/mc-mods/more-curses)
+  - [More Curses Mod](https://www.curseforge.com/minecraft/mc-mods/more-curses-mod)
   - [Just a Lot More Enchantments](https://www.curseforge.com/minecraft/mc-mods/just-a-lot-more-enchantments)
   - [Additional Enchantments](https://www.curseforge.com/minecraft/mc-mods/additional-enchantments)
   - [Celestial Enchantments](https://www.curseforge.com/minecraft/mc-mods/celestial-enchantments)
@@ -248,6 +262,8 @@
 
 ## Bosses/Mobs
 - ### Bosses
+  - [Roaring](https://www.curseforge.com/minecraft/mc-mods/roaring)
+  - [Velkhar: The Frozen Dominion](https://www.curseforge.com/minecraft/mc-mods/velkhar-the-frozen-dominion)
   - [Aquamirae](https://www.curseforge.com/minecraft/mc-mods/aquamirae)
   - [L_Ender's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm)
   - [Legendary Monsters](https://www.curseforge.com/minecraft/mc-mods/legendary-monsters)
