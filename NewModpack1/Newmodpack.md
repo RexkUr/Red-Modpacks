@@ -225,11 +225,11 @@
   - [Unique Accessories](https://legacy.curseforge.com/minecraft/mc-mods/unique-accessories)
   - [Enigmatic Legacy](https://legacy.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
   - [Enigmatic Addons](https://www.curseforge.com/minecraft/mc-mods/enigmatic-addons)
+  - [Enigmatic Extra](https://www.curseforge.com/minecraft/mc-mods/enigmatic-extra)
   - [Reliquary Reincarnations](https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations)
   - [Celestial Artifacts](https://www.curseforge.com/minecraft/mc-mods/celestial-artifacts)
   - [L2 Artifacts](https://www.curseforge.com/minecraft/mc-mods/l2-artifacts)
   - [Curse of Pandora](https://www.curseforge.com/minecraft/mc-mods/curse-of-pandora)
-  - [Chromatic Arsenal](https://legacy.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
 - ### Enchantments
   - [Immersive Enchanting](https://www.curseforge.com/minecraft/mc-mods/immersive-enchanting)
   - [TonsOfEnchants](https://www.curseforge.com/minecraft/mc-mods/tonsofenchants)
