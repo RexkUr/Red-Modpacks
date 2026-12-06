@@ -255,6 +255,7 @@
   - [Legendary Monsters](https://www.curseforge.com/minecraft/mc-mods/legendary-monsters)
   - [EEEAB's Mobs](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs)
     - [EEEAB's Mobs Custom Bossbars](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs-custom-bossbars)
+    - [EEEAB's Mobs: Ascend to Godhood](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs-ascend-to-godhood)
   - [Marium's Soulslike Weaponry](https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry)
   - [Ice and Fire: Dragons](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
   - [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge)
@@ -277,11 +278,11 @@
     - [Lethality: A Terramity Addon](https://www.curseforge.com/minecraft/mc-mods/lethality-a-terramity-addon)
   - [The Conjurer](https://www.curseforge.com/minecraft/mc-mods/the-conjurer)
   - [Fathomless Crimson](https://www.curseforge.com/minecraft/mc-mods/fathomless-crimson)
-  - Terra Entity
+  - [Confluence](https://www.curseforge.com/minecraft/mc-mods/confluence)
 - ### Mobs
   - [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
   - [Friends and Foes](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
-  - [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist)
+  - [Species](https://www.curseforge.com/minecraft/mc-mods/species)
   - [Enderman Overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)
   - [Creeper Overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
   - [Faunify](https://www.curseforge.com/minecraft/mc-mods/faunify)
