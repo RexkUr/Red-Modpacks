@@ -150,6 +150,8 @@
           - [Construct's Casting](https://legacy.curseforge.com/minecraft/mc-mods/constructs-casting)
     - ##### Unique Weapons (Done)
       - [Simply Swords](https://www.curseforge.com/minecraft/mc-mods/simply-swords)
+      - [Simply Bows](https://www.curseforge.com/minecraft/mc-mods/simply-bows)
+      - [Knave's Needs](https://www.curseforge.com/minecraft/mc-mods/knaves-needs)
       - [Simply More](https://www.curseforge.com/minecraft/mc-mods/simply-more)
       - [NenuFar's Swords and Weapons](https://www.curseforge.com/minecraft/mc-mods/nenufars-swords-weapons)
       - [TugkaNdeMan's Weaponry: Reforged](https://www.curseforge.com/minecraft/mc-mods/tugkandemans-weaponry-reforged)
@@ -283,6 +285,7 @@
   - [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
   - [Friends and Foes](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
   - [Species](https://www.curseforge.com/minecraft/mc-mods/species)
+  - [Dodos Mobs](https://www.curseforge.com/minecraft/mc-mods/dodos-mobs)
   - [Enderman Overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)
   - [Creeper Overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
   - [Faunify](https://www.curseforge.com/minecraft/mc-mods/faunify)
@@ -342,6 +345,7 @@
 - [Valhelsia Furniture](https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture)
 
 ## Coremods
+- [Enhanced AI](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai)
 - [Sanity: Descent into Madness](https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness)
 - [Revive Me](https://www.curseforge.com/minecraft/mc-mods/revive-me)
 - [Replication](https://www.curseforge.com/minecraft/mc-mods/replication)
